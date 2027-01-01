@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/37081018/README.md)
 <img width="1200" height="400" alt="pil" src="https://github.com/user-attachments/assets/aa6a9473-ca05-4ba8-81ad-636ad55efcc5" />
 <p align="center">
   <a href="https://github.com/ibomen111/BATTERY-PLUS/releases/latest"><img src="pil.gif" width="100%" alt="PİL+ / BATTERY+"></a>
